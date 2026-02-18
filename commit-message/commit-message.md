@@ -23,6 +23,8 @@ Generate a git commit message following the [Conventional Commits specification]
 5. If there are breaking changes, append `!` after the type/scope and add a `BREAKING CHANGE:` footer.
 </instructions>
 
+Always start `description` with uppercase.
+
 Output ONLY the commit message. Do NOT add explanations, markdown formatting, steps outputs, github outputs or code fences around it.
 
 <examples>
