@@ -1,0 +1,26 @@
+---
+description: Generate a Conventional Commits message from staged changes
+argument-hint: [scope]
+allowed-tools: Bash
+---
+
+Generate a git commit message following the [Conventional Commits specification](https://www.conventionalcommits.org/) based on the currently staged changes.
+
+<instructions>
+1. Run `git diff --staged` to inspect all staged changes.
+2. Determine the appropriate commit type:
+   - `feat`: introduces a new feature
+   - `fix`: patches a bug
+   - `docs`: documentation changes only
+   - `style`: formatting, whitespace — no logic change
+   - `refactor`: code restructuring without feature or bug change
+   - `test`: adding or correcting tests
+   - `chore`: build process, tooling, or dependency updates
+3. Write a short, imperative-mood description (max 72 characters for the full header line).
+4. Scope handling:
+   - If `$ARGUMENTS` is non-empty, use it as the scope: `type($ARGUMENTS): description`
+   - If `$ARGUMENTS` is empty, omit the scope: `type: description`
+5. If there are breaking changes, append `!` after the type/scope and add a `BREAKING CHANGE:` footer.
+</instructions>
+
+Output ONLY the commit message. Do NOT add explanations, markdown formatting, steps outputs, github outputs or code fences around it.
