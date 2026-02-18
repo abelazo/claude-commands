@@ -24,3 +24,12 @@ Generate a git commit message following the [Conventional Commits specification]
 </instructions>
 
 Output ONLY the commit message. Do NOT add explanations, markdown formatting, steps outputs, github outputs or code fences around it.
+
+<examples>
+    <example>
+        docs(JIRA-1234): Add just documentation to README.md
+    </example>
+    <example>
+        feat: First version of new StealMoney endpoint
+    </example>
+</examples>
