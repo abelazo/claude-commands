@@ -18,8 +18,9 @@ Generate a git commit message following the [Conventional Commits specification]
    - `chore`: build process, tooling, or dependency updates
 3. Write a short, imperative-mood description (max 72 characters for the full header line).
 4. Scope handling:
-   - If `$ARGUMENTS` is non-empty, use it as the scope: `type($ARGUMENTS): description`
-   - If `$ARGUMENTS` is empty, omit the scope: `type: description`
+   - $1 contains the `scope` of the commit (e.g., a JIRA ticket or module name).
+   - If `scope` is non-empty, use it as the scope: `type(scope): description`
+   - If `scope` is empty, omit the scope: `type: description`
 5. If there are breaking changes, append `!` after the type/scope and add a `BREAKING CHANGE:` footer.
 </instructions>
 
